@@ -1,0 +1,790 @@
+{
+    "data_questions": [
+        [
+            {
+                "question": "Fungsi utama program Flutter terdapat pada bagian mana?",
+                "options": [
+                    "build()",
+                    "main()",
+                    "Scaffold()",
+                    "Text()"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Widget apa yang digunakan untuk membungkus seluruh aplikasi dengan gaya Matrial Design?",
+                "options": [
+                    "Container",
+                    "Center",
+                    "MaterialApp",
+                    "Column"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Perintah flutter run digunakan untuk ...",
+                "options": [
+                    "membuat file baru",
+                    "menjalankan aplikasi flutter",
+                    "menghapus aplikasi",
+                    "mengupdate emulator"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Apa fungsi dari widget Center?",
+                "options": [
+                    "menjalankan aplikasi",
+                    "menempatkan widget di bagian tengah",
+                    "menampilkan gambar",
+                    "membuat tampilan tombol"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "StatelessWidget cocok digunakan untuk ...",
+                "options": [
+                    "Aplikasi yang berubah terus menurus",
+                    "widget yang menampilkan data statis",
+                    "widget dengan banyak animasi",
+                    "widget yang menerima input pengguna"
+                ],
+                "correctIndex": 1
+            }
+        ],
+        [
+            {
+                "question": "Widget yang digunakan untuk membuat kerangka utama aplikasi adalah ...",
+                "options": [
+                    "Text",
+                    "Scaffold",
+                    "Center",
+                    "Column"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "AppBar biasanya digunakan untuk ...",
+                "options": [
+                    "menampilkan tombol navigasi",
+                    "menyimpan data",
+                    "menampilkan teks biasa",
+                    "membuat form input"
+                ],
+                "correctIndex": 0
+            },
+            {
+                "question": "Dimanakah posisi FloatingActionButton baisanya terletak?",
+                "options": [
+                    "kiri atas layar",
+                    "tengah bawah layar",
+                    "kanan bawah layar",
+                    "tengah atas layar"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Manakah pernyataan yang benar tentang FloatingActionButton?",
+                "options": [
+                    "hanya bisa digunakan dalam AppBar",
+                    "tidak memiliki ikon",
+                    "Digunakan untuk tindakan utama di layar",
+                    "tidak bisa diberi warna"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Fungsi dari onPressed pada FloatingActionButton adalah ...",
+                "options": [
+                    "menentukan warna",
+                    "menentukan aksi saat tombol ditekan",
+                    "menampilkan AppBar",
+                    "menampilkan judul"
+                ],
+                "correctIndex": 1
+            }
+        ],
+        [
+            {
+                "question": "Widget apakah yang digunakan untuk menampilkan teks?",
+                "options": [
+                    "Image",
+                    "Text",
+                    "Icon",
+                    "Column"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Properti apa yang diguinakan untuk mengatur ukuran teks?",
+                "options": [
+                    "size",
+                    "length",
+                    "fontSize",
+                    "padding"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Fungsi dari Icons.favorite adalah untuk ...",
+                "options": [
+                    "menampilkan gambar",
+                    "menampilkan ikon hati",
+                    "mengganti warna background",
+                    "menambah teks"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Untuk menampilkan gambar dari internet, kita menggunakan ...",
+                "options": [
+                    "Image.assets()",
+                    "Image.icon()",
+                    "Image.network()",
+                    "Image.folder()"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Properti apa yang digunakan untuk menampilkan ikon di dalam FloatingActionButton?",
+                "options": [
+                    "style",
+                    "image",
+                    "child",
+                    "appBar"
+                ],
+                "correctIndex": 2
+            }
+        ],
+        [
+            {
+                "question": "Widget apakah yang digunakan untuk menyusun widget secara horizontal?",
+                "options": [
+                    "Column",
+                    "Row",
+                    "Stack",
+                    "Text"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Widget apakah yang digunakan untuk menyusun widget secara vertikal?",
+                "options": [
+                    "Row",
+                    "Icon",
+                    "Column",
+                    "Image"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Fungsi mainAxisAlignment dalam Row adalah ...",
+                "options": [
+                    "menentukan warna",
+                    "mengatur posisi sumbu utama vertikal dari widget",
+                    "mengatur posisi sumbu utama horizontal dari widget",
+                    "menampilkan teks"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Fungsi mainAxisAlignment dalam Column adalah ...",
+                "options": [
+                    "menentukan warna",
+                    "mengatur posisi sumbu utama vertikal dari widget",
+                    "mengatur posisi sumbu utama horizontal dari widget",
+                    "menampilkan teks"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Fungsi dari children dalam Row atau Column adalah ...",
+                "options": [
+                    "menambahkan dekorasi",
+                    "mengisi konten yang akan ditampilkan",
+                    "mengatur posisi horizontal dari widget",
+                    "menampilkan teks"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Jika ingin menyusun ikon dari kanan ke kiri secara sejajar, maka digunakan...",
+                "options": [
+                    "Column",
+                    "Text",
+                    "Row",
+                    "Image"
+                ],
+                "correctIndex": 2
+            }
+        ],
+        [
+            {
+                "question": "Widget apa yang digunakan untuk membuat tombol?",
+                "options": [
+                    "DropdownButton",
+                    "Slider",
+                    "ElevatedButton",
+                    "Icon"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Fungsi onPressed digunnakan untuk ...",
+                "options": [
+                    "memberi warna",
+                    "menyimpan data",
+                    "menangani aksi saat tombol ditekan",
+                    "menambaahkan gambar"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Apa kegunaan dari DropdownButton?",
+                "options": [
+                    "menampilkan gambar",
+                    "mmemilih salah satu dari beberapa pilihan",
+                    "menampilkan tombol",
+                    "mengatur volume"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Untuk mengatur nilai 0 sampai 100 dengan gerakan geser, kita menggunakan ...",
+                "options": [
+                    "DropdownButton",
+                    "ElevatedButton",
+                    "Checkbox",
+                    "Slider"
+                ],
+                "correctIndex": 3
+            },
+            {
+                "question": "Jika ingin menampilkan aksi saat penggguna memilih sesuatu dari dropdown, maka digunakan ...",
+                "options": [
+                    "onPressed",
+                    "onChanged",
+                    "onTap",
+                    "onSelect"
+                ],
+                "correctIndex": 1
+            }
+        ],
+        [
+            {
+                "question": "Apa perbedaan utama antara StateleessWidget dan StatefullWidget?",
+                "options": [
+                    "Stateless dapat berubah, Statefull tidak bisa",
+                    "Stateless memiliki state, Statefull tidak",
+                    "Statefull dapat mengubah tampilan menggunakan setState()",
+                    "Stateless lebih sulit digunakan"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Apa keggunaan dari setState() dalam StatefullWidget?",
+                "options": [
+                    "menggubah warna tema",
+                    "menyimpan file",
+                    "mengupdate tampilan saat data berubah",
+                    "membuat animasi"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Apa peran ChangeNotifier dalam Provider?",
+                "options": [
+                    "mengganti ikon aplikasi",
+                    "menyimpan data ke database",
+                    "memberi tahu widget saat data berubah",
+                    "menambah elemen UI otomatis"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Bagaimana cara mendaftarkan Provider di main.dart?",
+                "options": [
+                    "menggunakan MateriaApp() tanpa tambahan",
+                    "menambahkan ChangeNotifierProovider di sekitar MaterialApp()",
+                    "menggunakan StatelessWidget",
+                    "menambahkan Cosumer di awal aplikasi"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Apa fungsi dari Consumer dalam Provider?",
+                "options": [
+                    "menyimpan preferensi pengguna",
+                    "membuat tampilan statis",
+                    "menerima perubahan data dari Provider dan rebuild UI",
+                    "menjalankan fungsi HTTP"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Apa perbedaan antara Consumer dan Provider?",
+                "options": [
+                    "Consumer build sebagian, Provider seluruhnya",
+                    "hanya Consumer yang bisa pakai setState",
+                    "hanya Provider yang bisa pakai notifyListeeners()",
+                    "Provider lebih sulit digunakan"
+                ],
+                "correctIndex": 0
+            }
+        ],
+        [
+            {
+                "question": "Widget apakah yang digunakan untuk memberi jarak kosong antar komponen?",
+                "options": [
+                    "Expanded",
+                    "SizedBox",
+                    "Padding",
+                    "Column"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Fungsi utama dari widget Expanded adalah",
+                "options": [
+                    "memberi warna latar belakang",
+                    "menampilkan teks di tengah",
+                    "mengisi ruang kosong secara fleksibel",
+                    "memberi jarak antar elemen"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Untuk memberi jarak hanya di sisi kiri dan atas dari sebuah widget, kita bisa menggunakan",
+                "options": [
+                    "EdgeInsets.all",
+                    "EdgeInsets.symmetric",
+                    "EdgeInsets.only",
+                    "EdgeInsets.zero"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Untuk membuat dua kolom yang masing-masing mengisi setengah lebar layr, kita bisa menggunakan",
+                "options": [
+                    "Column dan Padding",
+                    "Row dan Expanded",
+                    "Row dan Padding",
+                    "Column dan SizedBox"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Widget Padding digunakan untuk...",
+                "options": [
+                    "menyusun widget secara vertikal",
+                    "mengatur tata letak grid",
+                    "memberikan jarak di dalam batas sebuah widget",
+                    "menambahkan teks dedngan format khusus"
+                ],
+                "correctIndex": 2
+            }
+        ],
+        [
+            {
+                "question": "Widget apa yang digunakan untuk membuat daftar yang jumlah elemennya bisa sangat banyak dan efisien?",
+                "options": [
+                    "Column",
+                    "ListView.builder",
+                    "Stack",
+                    "Row"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Widget mana yang digunakan untuk memberikan jarak antar item dalam ListView?",
+                "options": [
+                    "Expanded",
+                    "SizedBox",
+                    "Padding",
+                    "ListView.seperated"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Untuk membuat grid dengan jumlah kolom tetap, kamu bisa menggunakan ...",
+                "options": [
+                    "GridView.count",
+                    "GridView.extent",
+                    "GridView.builder",
+                    "GridView.static"
+                ],
+                "correctIndex": 0
+            },
+            {
+                "question": "Apa perbedaan utama antara ListView.builder dan ListView.seperated dalam Flutter?",
+                "options": [
+                    "ListView.seperated dapat menampilkan data tanpa scroll",
+                    "ListView.builder hanya digunakan untuk tampilan grid",
+                    "ListView.seperated memungkinkan menyisipkan widget terpisah antar item",
+                    "ListView.builder otomatis menambaahkan padding di setiap item"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Manakakh penyataan berikut yang benar mengenai GridView.count dan GridView.builder?",
+                "options": [
+                    "GridView.count lebih cocok digunakan untuk jumlah item tak terbatas",
+                    "GridView.builder memerlukan jumlah kolom ditentukan dengan crossAxisCount",
+                    "GridView.count cocok untuk jumlah item yang tetap dan layout sederhana",
+                    "GridView.builder tidak bisa digunakan untuk membangun grid dinamis"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Widget apa yang digunakan untuk memisahkan item pada setiap (antara) widget ListTile?",
+                "options": [
+                    "Row",
+                    "Column",
+                    "Padding",
+                    "Divider"
+                ],
+                "correctIndex": 3
+            }
+        ],
+        [
+            {
+                "question": "Apa fungsi utama dari widget ListTile?",
+                "options": [
+                    "menampilkan daftar item berbentuk grid",
+                    "menyusun teks dengan layout yang fleksibel",
+                    "menyediakan tampilan list dengan struktur lengkap (icon, teks, trailing)",
+                    "mengatur tata letak antar halaman"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Widget Card memiliki properti elevation yang berfungsi untuk..",
+                "options": [
+                    "menambahkan padding",
+                    "memberi efek bayangan (shadow)",
+                    "menentukan jumlah item",
+                    "mengubah warna latar belakang"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Widget apa yang digunakan untuk memberikan efek bayangan pada tampilan seperti kartu?",
+                "options": [
+                    "Column",
+                    "Row",
+                    "Card",
+                    "Scaffold"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Dimana sebaiknya(rekomendasi) Card digunakan?",
+                "options": [
+                    "hanya di dalam Scaffold",
+                    "untuk menampilkan teks biasa saja",
+                    "saat ingin memisahkan konten menjadi panel-panel yang rapi dan terstruktur",
+                    "tidak disarankan untuk digunakan"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "widget apa yang paling tepat untuk membuat daftar kegiatan yang terdiri dari ikon, judul dan subjudul?",
+                "options": [
+                    "TextField",
+                    "ListTile",
+                    "Image",
+                    "Button"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Pada dasarnya Card widget hanyalah sebuah widget yang dimodifikasi dari Container sedemikian rupa sehingga user tidak perlu repot men-design satu-per-satu dan cukup menggunakannya dari built-in Flutter",
+                "options": [
+                    "YES",
+                    "NO"
+                ],
+                "correctIndex": 0
+            }
+        ],
+        [
+            {
+                "question": "Widget apa yang digunakan untuk menerima input teks dari pengguna?",
+                "options": [
+                    "Button",
+                    "TextView",
+                    "TextField",
+                    "Label"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Fungsi dari TextEditingController adalah...",
+                "options": [
+                    "menampilkan teks",
+                    "mengontrol tampilan UI",
+                    "mengelola dan mengambil isi dari TextField",
+                    "menghapus inputan pengguna"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Checkbox cocok digunakan untuk...",
+                "options": [
+                    "input teks panjang",
+                    "pilihan tunggal",
+                    "pilihan ganda",
+                    "gambar"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Radio cocok digunakan untuk...",
+                "options": [
+                    "input teks panjang",
+                    "pilihan tunggal",
+                    "pilihan ganda",
+                    "gambar"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "untuk memastikan hanya satu pilihan yang bisa dipilih (misalnya tipe model mobil), widget yang tepat adalah...",
+                "options": [
+                    "Checkbox",
+                    "Dropdown",
+                    "RadioButton",
+                    "ToggleSwitch"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Di dalam RadioListTile, properti groupValue digunakan untuk...",
+                "options": [
+                    "menentukan warna latar belakang",
+                    "menentukan ikon",
+                    "menyimpan teks label",
+                    "mengelompokan radio yang dipilih"
+                ],
+                "correctIndex": 3
+            }
+        ],
+        [
+            {
+                "question": "Widget apa yang digunakan untuk membungkus field yang ingin divalidasi?",
+                "options": [
+                    "Text",
+                    "TextField",
+                    "Form",
+                    "Column"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Apa perbedaan widget TextField dan TextFormField?",
+                "options": [
+                    "TextFormField terletak didalam Form widget, sedangkan TextField bebas",
+                    "TextFormField punya properti validator, sedangkan TextField tidak",
+                    "opsi atas benar semua",
+                    "tidak ada yang benar"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Properti apa yang digunakan untuk menuliskan aturan validasi pada TextFormField?",
+                "options": [
+                    "onChanged",
+                    "decoration",
+                    "controller",
+                    "validator"
+                ],
+                "correctIndex": 3
+            },
+            {
+                "question": "Apa fungsi GlobalKey<FormState>",
+                "options": [
+                    "mengambil data dari API",
+                    "menyimpan state Form",
+                    "menambahkan layout",
+                    "mengganti teks otomatis"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Apa yang terjadi jika validator mengembalikan nilai selain null?",
+                "options": [
+                    "Field dianggap valid",
+                    "pesan error akan ditampilkan",
+                    "Field akan kosong",
+                    "tidak terjadi apa-apa"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Apa yang biasanya terjadi jika pengguna tidak memilih RadioButton(widget bukan dari bagian widget Form) dan langsung submit?",
+                "options": [
+                    "Aplikasi akan crash",
+                    "Validasi dilakukan",
+                    "Semua data hilang",
+                    "tidak terjadi apa-apa"
+                ],
+                "correctIndex": 3
+            }
+        ],
+        [
+            {
+                "question": "Apa fungsi dari FilterChip?",
+                "options": [
+                    "menampilkan aksi",
+                    "memilih satu dari banyak opsi",
+                    "memilih beberapa opsi",
+                    "menampilkan gambar"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Apa perbedaan utama antara ChoiceChip dan FilterChip?",
+                "options": [
+                    "ChoiceChip untuk satu pilihan, FilterChip beberapa pilihan",
+                    "ChoiceChip untuk banyak pilihan, FilterChip satu pilihan",
+                    "ChoiceChip bersifat statis, FilterChip dinamis",
+                    "tidak ada perbedaan"
+                ],
+                "correctIndex": 0
+            },
+            {
+                "question": "Apa fungsi utama dari Switch dalam aplikasi?",
+                "options": [
+                    "memilih filter",
+                    "menampilkan gambar",
+                    "mengubah status antara aktif dan tidak aktif",
+                    "menyimpan data"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "manakah dibawah ini yang merupakan contoh ActionChip?",
+                "options": [
+                    "Tag warna",
+                    "Tombol 'simpan' yaang berbentuk chip",
+                    "Pilihan satu kategori",
+                    "saklar lampu"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Jenis Chips manakah yang digunakan untuk menerima input pengguna?",
+                "options": [
+                    "FilterChip",
+                    "InputChip",
+                    "Switch",
+                    "ChoiceChip"
+                ],
+                "correctIndex": 1
+            }
+        ],
+        [
+            {
+                "question": "Apa fungsi dari Navigator.push()?",
+                "options": [
+                    "menutup aplikasi",
+                    "menambahkan widget ke list",
+                    "membuka halaman baru di atas halaman saat ini",
+                    "menghapus halaman pertama"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "metode apa yang digunakan untuk kembali ke halaman sebelumnya?",
+                "options": [
+                    "Navigator.forward()",
+                    "Navigator.push()",
+                    "Navigator.remove()",
+                    "Navigator.pop()"
+                ],
+                "correctIndex": 3
+            },
+            {
+                "question": "Apa manfaat menggunakan Class Parameter dalam navigasi?",
+                "options": [
+                    "menyimpan data lokal aplikasi",
+                    "mengirimkan data antar halaman",
+                    "menghapus state widget",
+                    "mengatur layout halaman"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "Navigator bekerja berdasarkan prinsip?",
+                "options": [
+                    "Loop",
+                    "Stack",
+                    "Queue",
+                    "Tree"
+                ],
+                "correctIndex": 1
+            },
+            {
+                "question": "di bawah ini adalah contoh pengiriman data antar halaman, kecuali...",
+                "options": [
+                    "constructor class",
+                    "named route arguments",
+                    "SharedPreferences",
+                    "Provider"
+                ],
+                "correctIndex": 1
+            }
+        ],
+        [
+            {
+                "question": "Apa fungsi utama dari Bottom Navigation?",
+                "options": [
+                    "menyusun data",
+                    "navigasi antar tab horizontal",
+                    "navigasi antar halaman utama navigasi",
+                    "menyimpan data pengguna"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Widget apa yang wajib digunakan bersama TabBar?",
+                "options": [
+                    "Row",
+                    "Column",
+                    "TabController",
+                    "DefaultTabController"
+                ],
+                "correctIndex": 3
+            },
+            {
+                "question": "Bagaimana cara berpindaah halaman menggunakan Named Route?",
+                "options": [
+                    "Navigator.pop()",
+                    "Navigator.push(context)",
+                    "Navigator.pushNamed(context,'routeName')",
+                    "Navigator.build()"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Apa kelebihan Named Routes dibanding push biasa?",
+                "options": [
+                    "lebih cepat",
+                    "lebih hemat memori",
+                    "lebih terorganisir",
+                    "tidak membutuhkan context"
+                ],
+                "correctIndex": 2
+            },
+            {
+                "question": "Dimana kita mendefenisikan Named Routes dalam MaterialApp?",
+                "options": [
+                    "onPressed",
+                    "appBar",
+                    "scaffold",
+                    "routes"
+                ],
+                "correctIndex": 3
+            }
+        ]
+    ]
+}

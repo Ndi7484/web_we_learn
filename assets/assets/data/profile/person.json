@@ -1,0 +1,54 @@
+{
+    "leaders": [
+        {
+            "nama": "Nsolice",
+            "aka": "Nsolice E'l d'Veylithar, S. Kom.",
+            "about": "hobbist",
+            "image": "assets/tmp_images/nsolice.png",
+            "email": "a2.7345@sutomo-mdn.sch.id",
+            "phone": "+62 813-7572-2601",
+            "desc": "Enjoy sketching ideas, experimenting with colors, and crafting layouts that feel intuitive and beautiful. At the same time, they dive into code, building apps, websites, or interactive experiences that bring those designs to life."
+        }
+    ],
+    "coders": [
+        {
+            "nama": "Nsolice",
+            "aka": "Nsolice E'l d'Veylithar, S. Kom.",
+            "about": "hobbist",
+            "image": "assets/tmp_images/nsolice.png",
+            "email": "a2.7345@sutomo-mdn.sch.id",
+            "phone": "+62 813-7572-2601",
+            "desc": "Enjoy sketching ideas, experimenting with colors, and crafting layouts that feel intuitive and beautiful. At the same time, they dive into code, building apps, websites, or interactive experiences that bring those designs to life."
+        }
+    ],
+    "designers": [
+        {
+            "nama": "Nsolice",
+            "aka": "Nsolice E'l d'Veylithar, S. Kom.",
+            "about": "hobbist",
+            "image": "assets/tmp_images/nsolice.png",
+            "email": "a2.7345@sutomo-mdn.sch.id",
+            "phone": "+62 813-7572-2601",
+            "desc": "Enjoy sketching ideas, experimenting with colors, and crafting layouts that feel intuitive and beautiful. At the same time, they dive into code, building apps, websites, or interactive experiences that bring those designs to life."
+        },
+        {
+            "nama": "Alveron",
+            "aka": "Alveron d'Lysandre",
+            "about": "designers",
+            "email": "alvereon@gmail.com",
+            "phone": "+62 123-4567-8900",
+            "desc": "Enjoy doing teh basics of UI/UX, experimenting with colors, and crafting layouts that feel intuitive and beautiful."
+        }
+    ],
+    "supporters": [
+        {
+            "nama": "Nsolice",
+            "aka": "Nsolice E'l d'Veylithar, S. Kom.",
+            "about": "hobbist",
+            "image": "assets/tmp_images/nsolice.png",
+            "email": "a2.7345@sutomo-mdn.sch.id",
+            "phone": "+62 813-7572-2601",
+            "desc": "Enjoy sketching ideas, experimenting with colors, and crafting layouts that feel intuitive and beautiful. At the same time, they dive into code, building apps, websites, or interactive experiences that bring those designs to life."
+        }
+    ]
+}

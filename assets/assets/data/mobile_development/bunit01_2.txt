@@ -1,0 +1,47 @@
+## 🌱 Big Picture
+This unit is like the “first bricks” of building with Flutter. It teaches you:
+- How to **install Flutter SDK and Android Studio**.
+- How to **run your first Flutter project**.
+
+---
+
+## 🛠️ Key Steps & Concepts
+
+### 1. Setting Up Flutter
+- **Install Git** → Needed for version control and Flutter setup.  
+- **Download Flutter SDK** → Place it in a `develop` folder, extract, and add its path to system environment variables.  
+- **Check installation** → Run `flutter doctor` in CMD to verify setup.  
+
+### 2. Installing Android Studio
+- Download from the official site.  
+- Install without changing default settings.  
+- Use **SDK Manager** to install required tools.  
+- Use **Virtual Device Manager** to create an emulator for testing apps.  
+
+### 3. Writing Your First Flutter Program
+- Every Flutter app starts with `main()`.  
+- `runApp()` launches the app.  
+- `MyApp` class (usually a **StatelessWidget**) defines the UI.  
+- Common widgets:
+  - **MaterialApp** → Wraps the app in Google’s Material Design.  
+  - **Scaffold** → Provides app structure (AppBar, body).  
+  - **Center** → Aligns content in the middle.  
+  - **Text** → Displays text.  
+
+### 4. Stateless vs Stateful Widgets
+| **Stateless** | **Stateful** |
+|---------------|--------------|
+| UI doesn’t change | UI can change dynamically |
+| Good for static text, icons, images | Good for buttons, inputs, animations |
+| Example: `Text("Hello")` | Example: `TextField()` |
+
+This unit focuses only on **StatelessWidget**. Stateful comes later.
+
+---
+
+## ✨ Unique Takeaway
+Think of this unit as **planting a seed in a digital garden**:
+- The **SDK & Android Studio** are the soil and tools.  
+- The **main() function** is the seed you plant.  
+- **StatelessWidget** is like a flower that blooms once and stays the same.  
+- Later, you’ll learn **StatefulWidget**, which is more like a plant that grows and changes with sunlight and water.  
